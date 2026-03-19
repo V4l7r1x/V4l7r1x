@@ -23,12 +23,6 @@ I focus on **analyzing network protocol integrity** and **building defensive fra
 
 ---
 
-### 📊 GitHub Stats
-![V4l7r1x's GitHub stats](https://github-readme-stats.vercel.app/api?username=Valtrix&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Valtrix&layout=compact&theme=tokyonight)
-
----
-
 ### 📚 SOC Analyst Roadmap (In Progress)
 
 * [ ] **SIEM Fundamentals:** Currently learning KQL for log searching in Sentinel/Elastic.
